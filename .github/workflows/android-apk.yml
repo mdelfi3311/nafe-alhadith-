@@ -40,6 +40,11 @@ jobs:
         with:
           channel: stable
 
+      - name: Generate Android project
+        run: |
+          cd "$PROJECT_DIR"
+          flutter create --platforms=android --org com.nafealhadith .
+
       - name: Install dependencies
         run: |
           cd "$PROJECT_DIR"
